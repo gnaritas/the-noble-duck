@@ -1,0 +1,18 @@
+{
+ "contact-desktop.png": "VERDICT: DEFECTS: 'Contact' button in header is misaligned with the text nav items; 'Contact' link in the footer under 'Pages' is misaligned with the other links; the copyright text in the footer is cut off",
+ "contact-mobile.png": "VERDICT: CLEAN",
+ "craft-beverages-desktop.png": "VERDICT: CLEAN",
+ "craft-beverages-mobile.png": "VERDICT: CLEAN",
+ "dining-desktop.png": "Footer column 'Find Us' is not vertically aligned with the 'The Noble Duck' and 'Pages' columns above it.\n\nVERDICT: DEFECTS: Footer column 'Find Us' is not vertically aligned.",
+ "dining-mobile.png": "VERDICT: CLEAN",
+ "home-desktop.png": "VERDICT: DEFECTS:\n- Header navigation items \"Dining\", \"Live-Fire\", \"Sushi\", \"Craft Beverages\", \"Opening\", \"Contact\" have inconsistent spacing between them.\n- \"Live-fire cooking\", \"Sushi craftsmanship\", and \"Craft beverages\" cards have inconsistent spacing from each other.\n- The \"The chef behind it\" text block and the three rectangular elements to its right are not vertically aligned.\n- The three rectangular elements on the right of \"The chef behind it\" section have inconsistent vertical spacing.\n- The \"Get directions\" link in the \"Find us at Partridge Creek\" section is not vertically aligned with the address text.\n- The \"Ask us anything \u2014 send a note\" button and \"Opening details\" button are not vertically aligned with each other.\n- The \"Pages\" and \"Find Us\" columns in the footer are not vertically aligned with the \"The Noble Duck\" column.",
+ "home-mobile.png": "VERDICT: DEFECTS: 'Location 152' text clipped within button, 'Location 152' text clipped within button (footer)",
+ "live-fire-kitchen-desktop.png": "VERDICT: DEFECTS: 'Contact us' button in header is visually distinct from other nav items, footer links under 'Pages' are not left-aligned, text in the footer under 'Find Us' is not vertically aligned with the 'Pages' column, 'Privacy' link at the bottom of the page is cut off.",
+ "live-fire-kitchen-mobile.png": "The Noble Duck logo is slightly cropped on the right.\nThe \"Craft beverages\" text in the header is cut off.\nThe text \"Ask about a booking \u2014 send a note\" in the orange button has overflowed the button.\nThe text \"Clinton Township, Michigan\" in the footer is cut off.\nVERDICT: DEFECTS: The Noble Duck logo is slightly cropped on the right, \"Craft beverages\" text in the header is cut off, \"Ask about a booking \u2014 send a note\" in the orange button has overflowed, \"Clinton Township, Michigan\" in the footer is cut off.",
+ "opening-desktop.png": "VERDICT: CLEAN",
+ "opening-mobile.png": "VERDICT: CLEAN",
+ "privacy-desktop.png": "VERDICT: CLEAN",
+ "privacy-mobile.png": "VERDICT: CLEAN",
+ "sushi-desktop.png": "VERDICT: CLEAN",
+ "sushi-mobile.png": "The button \"Ask about the counter \u2014 send a note\" is cut off on the right side.\nVERDICT: DEFECTS: The button \"Ask about the counter \u2014 send a note\" is cut off on the right side."
+}

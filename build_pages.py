@@ -244,7 +244,7 @@ home_body = f"""<section class="hero"><div class="wrap">
 <section class="chef"><div class="wrap"><h2>The chef behind it</h2>
 <div class="chef-grid">
 <p class="big">{CHEF} created Detroit's {FLAGSHIP} Restaurant. {esc(SITE)} is his new concept — modern Japanese dining that runs sushi, prime steaks, and live-fire cooking through the same kitchen, at {MALL}.</p>
-<ul class="marks"><li>4,831 square feet on location {SUITE}</li><li>Opening this holiday season</li><li>Outdoor patio planned for summer 2027</li></ul>
+<ul class="marks"><li>4,831 square feet at {SUITE}</li><li>Opening this holiday season</li><li>Outdoor patio planned for summer 2027</li></ul>
 </div></div></section>
 {visit_block()}"""
 
@@ -355,7 +355,7 @@ page(
 open_body = f"""<section class="phero"><div class="wrap">
 <p class="kicker">Opening details</p>
 <h1>Opening this holiday season, at Partridge Creek.</h1>
-<p class="lead">{esc(SITE)} takes over location {SUITE} on the east end of {MALL} — the {4831:,}-square-foot space formerly home to Bar Louie Tavern &amp; Grill — with an outdoor patio planned for summer 2027.</p>
+<p class="lead">{esc(SITE)} takes over {SUITE} on the east end of {MALL} — the {4831:,}-square-foot space formerly home to Bar Louie Tavern &amp; Grill — with an outdoor patio planned for summer 2027.</p>
 </div></section>
 <section class="odo"><div class="wrap">
 <div class="odogrid">
@@ -371,7 +371,7 @@ open_body = f"""<section class="phero"><div class="wrap">
 
 page(
     "Opening This Holiday Season — The Noble Duck at Partridge Creek, Clinton Township MI",
-    f"{esc(SITE)} opens this holiday season at {MALL} location {SUITE} — a {4831:,}-square-foot Japanese sushi and steakhouse with live-fire cooking, with a patio planned for summer 2027.",
+    f"{esc(SITE)} opens this holiday season at {MALL}, {SUITE} — a {4831:,}-square-foot Japanese sushi and steakhouse with live-fire cooking, with a patio planned for summer 2027.",
     "/opening",
     open_body,
     "/opening",
@@ -405,7 +405,7 @@ contact_body = f"""<section class="phero"><div class="wrap">
 
 page(
     "Contact & Directions — The Noble Duck, Clinton Township MI",
-    f"Contact {esc(SITE)} — Japanese sushi and steakhouse at {MALL} location {SUITE}, {STREET}, {CITYST}. Opening this holiday season; send a note about bookings, menus, or events.",
+    f"Contact {esc(SITE)} — Japanese sushi and steakhouse at {MALL}, {SUITE}, {STREET}, {CITYST}. Opening this holiday season; send a note about bookings, menus, or events.",
     "/contact",
     contact_body,
     "/contact",
