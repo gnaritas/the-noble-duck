@@ -14,5 +14,6 @@
  "privacy-desktop.png": "VERDICT: CLEAN",
  "privacy-mobile.png": "VERDICT: CLEAN",
  "sushi-desktop.png": "VERDICT: CLEAN",
- "sushi-mobile.png": "The button \"Ask about the counter \u2014 send a note\" is cut off on the right side.\nVERDICT: DEFECTS: The button \"Ask about the counter \u2014 send a note\" is cut off on the right side."
+ "sushi-mobile.png": "The button \"Ask about the counter \u2014 send a note\" is cut off on the right side.\nVERDICT: DEFECTS: The button \"Ask about the counter \u2014 send a note\" is cut off on the right side.",
+ "_adjudication_2026-11-30": "Sheet claims adjudicated: ALL dead under rect probes (nav cy uniform 32; footer columns identical T/B; zero clipped elements at 390 and 1280; cards 333px identical w/ even 18px gutters) EXCEPT one real copy defect found by native-res chef-section vision: duplicated phrase 'on location Location 152' in 4 template sites \u2014 fixed in build_pages.py ('at Location 152'), redeployed, live wording re-proven. Post-fix native-res passes: chef cards verbatim clean, mobile hero CLEAN, footer legal line complete (crops /tmp/noble-crop-chef2.png, /tmp/noble-crop-m-hero.png, /tmp/noble-crop-foot2.png). RENDER-SWEEP PASS 8 pages x 2 viewports."
 }
