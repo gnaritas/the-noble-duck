@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /open
+Disallow: /pixel.gif
+Disallow: /shot/
+
+Sitemap: https://the-noble-duck-demo.up.railway.app/sitemap.xml
